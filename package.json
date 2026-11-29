@@ -1,0 +1,13 @@
+{
+  "name": "hubmir-seo-toolkit",
+  "version": "1.0.0",
+  "description": "Open-source browser-based tools for technical on-page SEO.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/tools.test.mjs",
+    "test:browser": "node tests/chromium.mjs",
+    "demo": "node examples/serve.mjs"
+  }
+}
