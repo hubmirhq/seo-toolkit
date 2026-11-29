@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "HubMir SEO Toolkit",
+  "version": "1.0.0",
+  "description": "Inspect metadata, headings, links, images and technical SEO directly in your browser.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "HubMir SEO Toolkit",
+    "default_popup": "src/extension/popup.html"
+  },
+  "icons": {
+    "16": "assets/toolkit-16.png",
+    "32": "assets/toolkit-32.png",
+    "48": "assets/toolkit-48.png",
+    "128": "assets/toolkit-128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+U"
+      }
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoDtIEEfvlH846FoKYG6UzXwslCQb7hKzYpFnhkd195tuV1D+Vjh2WAaIXBQ0NdPrfwGX+8uSAx7Qicr1yQRsAypx6dYj9q/bpRXwTzv3OlorQTww95erEiiZlxuuMHa0z30+aRxH1d7oOf5zrz1yun/8VLsRbEd6vrPQzSVRpxOGgqYyR7AjiaIBDh6ffyfeGLrkRQzTYhxQC4L/Yc4o3VX7pfek/9WirXFQHNp+FENB3I/VmKPPwj9huzwgiEhp4Gown7ccuvKjIqWRj3IrriA/8UgUzj8ZuU6O6CzBf7NCKYhRtdDyjHVnc6MTz5rqHeH3IYByF11XgCSXWfLupQIDAQAB"
+}
