@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible product or documentation bug.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not post tokens, cookies, private URLs, personal data, or private analytics reports. Use SECURITY.md for private vulnerability reporting."
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, extension version and operating system
+      placeholder: "Browser version, extension version, operating system"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use a public test page or synthetic example.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Public issue check
+      options:
+        - label: I reviewed this issue and removed private information.
+          required: true

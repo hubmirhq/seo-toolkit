@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a workflow or documentation improvement.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not post tokens, cookies, private URLs, personal data, or private analytics reports."
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and the current difficulty using a synthetic example.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What outcome would help?
+    validations:
+      required: true
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Public issue check
+      options:
+        - label: I reviewed this issue and removed private information.
+          required: true
