@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HubMir SEO Toolkit</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.mjs"></script>
+</head>
+<body>
+  <header class="brand">
+    <img src="../../assets/toolkit-32.png" width="24" height="24" alt="">
+    <span>HubMir <strong>SEO Toolkit</strong></span>
+  </header>
+  <main class="sheet">
+    <div class="title">
+      <div><h1>Page inspection</h1><p id="page" class="scope">Active browser tab</p></div>
+      <button id="scan" class="primary">Inspect page</button>
+    </div>
+    <p id="status" role="status" aria-live="polite">Open a web page, then inspect it from this popup.</p>
+    <div id="report" hidden>
+      <dl id="summary" class="summary"></dl>
+      <nav aria-label="Inspection sections" id="navigation">
+        <button type="button" data-section="overview" aria-pressed="true">Metadata</button>
+        <button type="button" data-section="content" aria-pressed="false">Content</button>
+        <button type="button" data-section="technical" aria-pressed="false">Site checks</button>
+      </nav>
+      <section id="results" aria-label="Inspection results"></section>
+    </div>
+    <footer><a href="https://hubmir.com/" target="_blank" rel="noopener noreferrer">Advanced website analytics and integrations ↗</a></footer>
+  </main>
+</body>
+</html>
